@@ -1,0 +1,184 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    margin: 0;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 17px;
+    background-color: #F9F7F4;
+    color: #44444E;
+    line-height: 1.6;
+}
+
+#showcase{
+    background-image: url("../images/Legzira\ Beach.png");
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #F9F7F4;
+    padding: 0 20px;
+}
+
+#showcase h1, #CTA-Section h2{
+    font-size: 50px;
+    line-height: 1.1;
+    margin-bottom: 15px;
+    text-transform: capitalize;
+}
+
+#showcase h1,#showcase p, #CTA-Section h2{
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+#showcase p , #CTA-Section p{
+    font-size: 20px;
+    max-width: 700px;
+}
+
+#showcase .button , #CTA-Section button{
+    font-size: 18px;
+    text-decoration: none;
+    background-color: #D94E2B;
+    border: none;
+    color: #F9F7F4;
+    border-radius: 10px;
+    padding: 10px 20px;
+    margin-top: 20px;
+     transition: transform 0.2s ease;
+}
+
+#showcase .button:hover , #CTA-Section button:hover{
+    transform: scale(1.1);
+}
+
+.section{
+    padding: 30px;
+    text-align: center;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.section h2{
+    font-size: 30px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    text-transform: capitalize;
+    color: #D94E2B;
+}
+#section-a {
+    background-color: #FDFBEE;
+}
+#section-a p{
+    max-width: 800px;
+}
+
+#section-b {
+    background-color: #CBE9F7;
+    min-height: max-content;
+}
+
+#section-b h2{
+    color: #D94E2B;
+    margin-bottom: 40px;
+}
+
+.activities{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 50px;
+    padding: auto 50px;
+}
+
+.activity{
+    width: 130px;
+    height: 130px;
+    padding: 13px;
+    border: 2px #007A8C solid;
+    transition: transform 0.2s ease;
+}
+
+.activity img{
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+}
+
+.activity h3{
+    font-size: 11px;
+    font-weight: 600;
+    color: #D94E2B;
+    padding-bottom: 2px ;
+}
+
+.activity p{
+    font-size: 8px;
+    font-weight: 600;
+}
+
+.activity:hover{
+    background-color: #007A8C;
+    color: #F9F7F4;
+    transform: scale(1.1);
+}
+
+.list{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 600px;
+}
+
+.list ul{
+    text-align: left;
+    line-height: 2.6;
+    padding: 0 20px;
+}
+
+#CTA-Section{
+    background: linear-gradient(160deg, #D94E2B, #481E14);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #FEFFC4;
+    padding: 0 20px;
+}
+
+#CTA-Section h2{
+    color: #FF9D00;
+    margin-bottom: 20px;
+}
+
+
+#CTA-Section button{
+    background-color: #D94E2B;
+    padding: 20px 15px;
+    margin-top: 40px;
+}
+
+@media (max-width: 992px) {
+  .activities {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .activity:nth-child(4) {
+  grid-column: 2; 
+}
+}
+@media (max-width: 600px) {
+  .activities {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
